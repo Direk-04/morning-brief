@@ -1,14 +1,14 @@
-GOOGL: 501 rows from yahoo
-INTC: 501 rows from yahoo
-DIS: 501 rows from yahoo
-META: 501 rows from yahoo
-AMD: 501 rows from yahoo
-AAPL: 501 rows from yahoo
+GOOGL: 500 rows from yahoo
+INTC: 500 rows from yahoo
+DIS: 500 rows from yahoo
+META: 500 rows from yahoo
+AMD: 500 rows from yahoo
+AAPL: 500 rows from yahoo
 news item sample keys: ['id', 'content'] ['id', 'contentType', 'title', 'description', 'summary', 'pubDate', 'displayTime', 'isHosted', 'previewUrl', 'thumbnail', 'provider', 'canonicalUrl']
-MSFT: 501 rows from yahoo
-AMZN: 501 rows from yahoo
-NFLX: 501 rows from yahoo
-NVDA: 501 rows from yahoo
+MSFT: 500 rows from yahoo
+AMZN: 500 rows from yahoo
+NFLX: 500 rows from yahoo
+NVDA: 500 rows from yahoo
 KTB: 484 rows from yahoo
 ADVANC: 484 rows from yahoo
 KBANK: 484 rows from yahoo
