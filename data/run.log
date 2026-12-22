@@ -9,21 +9,21 @@ MSFT: 500 rows from yahoo
 AMZN: 500 rows from yahoo
 NFLX: 500 rows from yahoo
 NVDA: 500 rows from yahoo
-KTB: 480 rows from yahoo
-ADVANC: 480 rows from yahoo
-KBANK: 480 rows from yahoo
-PTT: 480 rows from yahoo
-PTTGC: 480 rows from yahoo
-SCB: 480 rows from yahoo
+KTB: 481 rows from yahoo
+ADVANC: 481 rows from yahoo
+KBANK: 481 rows from yahoo
+PTT: 481 rows from yahoo
+PTTGC: 481 rows from yahoo
+SCB: 481 rows from yahoo
 SCB.BK news: none
-BBL: 480 rows from yahoo
-PTTEP: 480 rows from yahoo
-CPALL: 480 rows from yahoo
+BBL: 481 rows from yahoo
+PTTEP: 481 rows from yahoo
+CPALL: 481 rows from yahoo
 CPALL.BK news: none
-THAI: 480 rows from yahoo
-STECON: 480 rows from yahoo
+THAI: 481 rows from yahoo
+STECON: 481 rows from yahoo
 STECON.BK news: none
 XAUUSD: 502 rows from yahoo
 XAGUSD: 502 rows from yahoo
-USDTHB: 516 rows from yahoo
+USDTHB: 517 rows from yahoo
 wrote 24 assets, failed: []
